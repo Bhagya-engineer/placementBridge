@@ -1,0 +1,2725 @@
+{
+  "adminClaimed": false,
+  "nextIds": {
+    "user": 17,
+    "student": 13,
+    "academic": 6,
+    "project": 6,
+    "certification": 3,
+    "resume": 6,
+    "skill": 29,
+    "alias": 21,
+    "company": 7,
+    "recruiter": 3,
+    "job": 8,
+    "round": 15,
+    "application": 9,
+    "history": 18,
+    "roundResult": 2,
+    "offer": 5,
+    "notification": 5,
+    "audit": 4
+  },
+  "departments": [
+    {
+      "id": 1,
+      "name": "Computer Science & Engineering",
+      "code": "CSE"
+    },
+    {
+      "id": 2,
+      "name": "Information Technology",
+      "code": "IT"
+    },
+    {
+      "id": 3,
+      "name": "Electronics & Communication",
+      "code": "ECE"
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Engineering",
+      "code": "ME"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "arjun.mehta@campus.edu",
+      "fullName": "Arjun Mehta",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-30T13:45:07.515Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 2,
+      "email": "tpo@campus.edu",
+      "fullName": "Dr. Kavita Nair",
+      "role": "PLACEMENT_OFFICER",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "fdfc4c3ead838b7a8d7731a5531551fa:4fa85c71cb490219d520aad458d381c73b3f009ab65b0bc359a97c892538233093d37a3862f613d43b6169723172b67febfb30e38214c1d52ebcbb3e9dd52c73"
+    },
+    {
+      "id": 3,
+      "email": "recruiter@razorpay.demo",
+      "fullName": "Siddharth Rao",
+      "role": "RECRUITER",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "dd20a88d439e24b999eb07ae06b37e1a:fd1b06107c3b4fe5ca9dcdee167255a383e437ee0b119af21ec61919fbeec142f3429b703ea43b5ca3f5d80268316dbf76662f92e2da40b44249e0596c20bc65"
+    },
+    {
+      "id": 4,
+      "email": "recruiter@atlassian.demo",
+      "fullName": "Meera Iyer",
+      "role": "RECRUITER",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "dd20a88d439e24b999eb07ae06b37e1a:fd1b06107c3b4fe5ca9dcdee167255a383e437ee0b119af21ec61919fbeec142f3429b703ea43b5ca3f5d80268316dbf76662f92e2da40b44249e0596c20bc65"
+    },
+    {
+      "id": 5,
+      "email": "admin@campus.edu",
+      "fullName": "System Administrator",
+      "role": "ADMIN",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": null,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": ""
+    },
+    {
+      "id": 6,
+      "email": "priya.sharma@campus.edu",
+      "fullName": "Priya Sharma",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 7,
+      "email": "rohan.verma@campus.edu",
+      "fullName": "Rohan Verma",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 8,
+      "email": "ananya.gupta@campus.edu",
+      "fullName": "Ananya Gupta",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 9,
+      "email": "vikram.joshi@campus.edu",
+      "fullName": "Vikram Joshi",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 10,
+      "email": "sneha.kulkarni@campus.edu",
+      "fullName": "Sneha Kulkarni",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 11,
+      "email": "aditya.reddy@campus.edu",
+      "fullName": "Aditya Reddy",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 12,
+      "email": "neha.patel@campus.edu",
+      "fullName": "Neha Patel",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 13,
+      "email": "karthik.subramanian@campus.edu",
+      "fullName": "Karthik Subramanian",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 14,
+      "email": "divya.menon@campus.edu",
+      "fullName": "Divya Menon",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 15,
+      "email": "harsh.agarwal@campus.edu",
+      "fullName": "Harsh Agarwal",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    },
+    {
+      "id": 16,
+      "email": "tanvi.desai@campus.edu",
+      "fullName": "Tanvi Desai",
+      "role": "STUDENT",
+      "isActive": true,
+      "emailVerified": true,
+      "lastLoginAt": "2026-11-28T09:30:00.000Z",
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "passwordHash": "68b205b4f6a1085f77ef5c8a5e8f219b:7391eeb74de81cd79222e6dcd92f1d93a8f81f660f8743d7b3cace550e1a88e4096b21ec44d22cf06771f477ed0fa1aa1021dadc3a8af1f8feb89cea8562b809"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "userId": 1,
+      "fullName": "Arjun Mehta",
+      "email": "arjun.mehta@campus.edu",
+      "rollNumber": "2023CSE042",
+      "departmentId": 1,
+      "departmentCode": "CSE",
+      "departmentName": "Computer Science & Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98204 11420",
+      "dob": "2005-04-12",
+      "currentCgpa": 8.64,
+      "activeBacklogs": 0,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "https://github.com/arjunmehta-dev",
+      "linkedinUrl": "https://linkedin.com/in/arjunmehta-cse",
+      "academics": [
+        {
+          "id": 1,
+          "studentId": 1,
+          "level": "10TH",
+          "institution": "Delhi Public School",
+          "percentageOrCgpa": 94.2,
+          "year": 2021
+        },
+        {
+          "id": 2,
+          "studentId": 1,
+          "level": "12TH",
+          "institution": "Delhi Public School",
+          "percentageOrCgpa": 92.6,
+          "year": 2023
+        },
+        {
+          "id": 3,
+          "studentId": 1,
+          "level": "UG",
+          "institution": "Institute of Engineering & Technology",
+          "percentageOrCgpa": 8.64,
+          "year": 2027
+        }
+      ],
+      "skills": [
+        {
+          "studentId": 1,
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 1,
+          "skillId": 2,
+          "skillName": "Spring Boot",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "RESUME_PARSED"
+        },
+        {
+          "studentId": 1,
+          "skillId": 3,
+          "skillName": "TypeScript",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 1,
+          "skillId": 4,
+          "skillName": "React",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "RESUME_PARSED"
+        },
+        {
+          "studentId": 1,
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "RESUME_PARSED"
+        },
+        {
+          "studentId": 1,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 1,
+          "skillId": 14,
+          "skillName": "REST APIs",
+          "category": "CONCEPT",
+          "proficiency": 5,
+          "source": "RESUME_PARSED"
+        },
+        {
+          "studentId": 1,
+          "skillId": 15,
+          "skillName": "Git",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "RESUME_PARSED"
+        },
+        {
+          "studentId": 1,
+          "skillId": 9,
+          "skillName": "Docker",
+          "category": "TOOL",
+          "proficiency": 2,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [
+        {
+          "id": 1,
+          "studentId": 1,
+          "title": "Distributed Rate Limiter Gateway",
+          "description": "Built a token-bucket API gateway in Java and Spring Boot handling 4,500 req/s with Redis-backed sliding window quotas.",
+          "techStack": [
+            "Java",
+            "Spring Boot",
+            "REST APIs",
+            "SQL"
+          ],
+          "url": "https://github.com/arjunmehta-dev/rate-limiter-gateway"
+        },
+        {
+          "id": 2,
+          "studentId": 1,
+          "title": "Campus Event & Hostel Ledger",
+          "description": "Full-stack React + TypeScript portal with PostgreSQL row-level access control for 1,200 hostel residents.",
+          "techStack": [
+            "React",
+            "TypeScript",
+            "SQL"
+          ],
+          "url": "https://github.com/arjunmehta-dev/hostel-ledger"
+        }
+      ],
+      "certifications": [
+        {
+          "id": 1,
+          "studentId": 1,
+          "name": "AWS Cloud Practitioner Essentials",
+          "issuer": "Amazon Web Services",
+          "issuedOn": "2026-06-15"
+        },
+        {
+          "id": 2,
+          "studentId": 1,
+          "name": "Algorithmic Problem Solving Specialization",
+          "issuer": "Coursera",
+          "issuedOn": "2025-12-10"
+        }
+      ],
+      "resumes": [
+        {
+          "id": 1,
+          "studentId": 1,
+          "fileName": "Arjun_Mehta_SDE_Resume_v2.txt",
+          "fileSize": 1840,
+          "mimeType": "text/plain",
+          "version": 1,
+          "isPrimary": true,
+          "parseStatus": "PARSED",
+          "extractedText": "Arjun Mehta | B.Tech CSE (Batch 2027) | CGPA: 8.64\nSkills: Java, Spring Boot, TypeScript, React, SQL, REST APIs, Git, DSA, Docker\nProjects: Distributed Rate Limiter Gateway using Spring Boot and Java; Campus Hostel Ledger using React and TypeScript.",
+          "extractedSkillIds": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            12,
+            14,
+            15,
+            9
+          ],
+          "extractedSkillNames": [
+            "Java",
+            "Spring Boot",
+            "TypeScript",
+            "React",
+            "SQL",
+            "Data Structures & Algorithms",
+            "REST APIs",
+            "Git",
+            "Docker"
+          ],
+          "detectedCgpa": 8.64,
+          "uploadedAt": "2026-11-15T10:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 6,
+      "fullName": "Priya Sharma",
+      "email": "priya.sharma@campus.edu",
+      "rollNumber": "2023IT011",
+      "departmentId": 2,
+      "departmentCode": "IT",
+      "departmentName": "Information Technology",
+      "batchYear": 2027,
+      "phone": "+91 98111 22334",
+      "dob": "2005-01-24",
+      "currentCgpa": 9.18,
+      "activeBacklogs": 0,
+      "placementStatus": "PLACED",
+      "githubUrl": "https://github.com/priyasharma",
+      "linkedinUrl": "https://linkedin.com/in/priyasharma",
+      "academics": [
+        {
+          "id": 4,
+          "studentId": 2,
+          "level": "UG",
+          "institution": "Institute of Engineering & Technology",
+          "percentageOrCgpa": 9.18,
+          "year": 2027
+        }
+      ],
+      "skills": [
+        {
+          "studentId": 2,
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 2,
+          "skillName": "Spring Boot",
+          "category": "FRAMEWORK",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 8,
+          "skillName": "PostgreSQL",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 9,
+          "skillName": "Docker",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 11,
+          "skillName": "AWS",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 13,
+          "skillName": "System Design",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 2,
+          "skillId": 19,
+          "skillName": "Redis",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [
+        {
+          "id": 3,
+          "studentId": 2,
+          "title": "Event-Driven Invoice Engine",
+          "description": "Built fault-tolerant billing pipeline with Java, PostgreSQL, and Redis.",
+          "techStack": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "Redis"
+          ],
+          "url": "https://github.com/priyasharma/invoice-engine"
+        }
+      ],
+      "certifications": [],
+      "resumes": [
+        {
+          "id": 2,
+          "studentId": 2,
+          "fileName": "Priya_Sharma_Resume.txt",
+          "fileSize": 1420,
+          "mimeType": "text/plain",
+          "version": 1,
+          "isPrimary": true,
+          "parseStatus": "PARSED",
+          "extractedText": "Priya Sharma | IT | CGPA 9.18 | Java, Spring Boot, PostgreSQL, Docker, AWS, Redis, System Design",
+          "extractedSkillIds": [
+            1,
+            2,
+            8,
+            9,
+            11,
+            12,
+            13,
+            19
+          ],
+          "extractedSkillNames": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "Docker",
+            "AWS",
+            "Data Structures & Algorithms",
+            "System Design",
+            "Redis"
+          ],
+          "detectedCgpa": 9.18,
+          "uploadedAt": "2026-11-10T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "userId": 7,
+      "fullName": "Rohan Verma",
+      "email": "rohan.verma@campus.edu",
+      "rollNumber": "2023CSE088",
+      "departmentId": 1,
+      "departmentCode": "CSE",
+      "departmentName": "Computer Science & Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98765 43210",
+      "dob": "2005-06-19",
+      "currentCgpa": 7.92,
+      "activeBacklogs": 0,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "https://github.com/rohanverma",
+      "linkedinUrl": "https://linkedin.com/in/rohanverma",
+      "academics": [
+        {
+          "id": 5,
+          "studentId": 3,
+          "level": "UG",
+          "institution": "Institute of Engineering & Technology",
+          "percentageOrCgpa": 7.92,
+          "year": 2027
+        }
+      ],
+      "skills": [
+        {
+          "studentId": 3,
+          "skillId": 3,
+          "skillName": "TypeScript",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 3,
+          "skillId": 4,
+          "skillName": "React",
+          "category": "FRAMEWORK",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 3,
+          "skillId": 5,
+          "skillName": "Node.js",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 3,
+          "skillId": 17,
+          "skillName": "JavaScript",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 3,
+          "skillId": 18,
+          "skillName": "Next.js",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 3,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 3,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [
+        {
+          "id": 4,
+          "studentId": 3,
+          "title": "Realtime Code Pair Editor",
+          "description": "Collaborative browser IDE using React, TypeScript, and Node.js WebSockets.",
+          "techStack": [
+            "React",
+            "TypeScript",
+            "Node.js"
+          ],
+          "url": "https://github.com/rohanverma/pair-ide"
+        }
+      ],
+      "certifications": [],
+      "resumes": [
+        {
+          "id": 3,
+          "studentId": 3,
+          "fileName": "Rohan_Verma_Frontend.txt",
+          "fileSize": 1200,
+          "mimeType": "text/plain",
+          "version": 1,
+          "isPrimary": true,
+          "parseStatus": "PARSED",
+          "extractedText": "Rohan Verma | CSE | CGPA 7.92 | TypeScript, React, Node.js, JavaScript, Next.js",
+          "extractedSkillIds": [
+            3,
+            4,
+            5,
+            17,
+            18
+          ],
+          "extractedSkillNames": [
+            "TypeScript",
+            "React",
+            "Node.js",
+            "JavaScript",
+            "Next.js"
+          ],
+          "detectedCgpa": 7.92,
+          "uploadedAt": "2026-11-12T09:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "userId": 8,
+      "fullName": "Ananya Gupta",
+      "email": "ananya.gupta@campus.edu",
+      "rollNumber": "2023CSE019",
+      "departmentId": 1,
+      "departmentCode": "CSE",
+      "departmentName": "Computer Science & Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98109 88776",
+      "dob": "2005-02-09",
+      "currentCgpa": 9.04,
+      "activeBacklogs": 0,
+      "placementStatus": "PLACED",
+      "githubUrl": "https://github.com/ananyagupta",
+      "linkedinUrl": "https://linkedin.com/in/ananyagupta",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 4,
+          "skillId": 6,
+          "skillName": "Python",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 4,
+          "skillId": 21,
+          "skillName": "Machine Learning",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 4,
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 4,
+          "skillId": 8,
+          "skillName": "PostgreSQL",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 4,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 4,
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": [
+        {
+          "id": 4,
+          "studentId": 4,
+          "fileName": "Ananya_Gupta_CV.txt",
+          "fileSize": 1300,
+          "mimeType": "text/plain",
+          "version": 1,
+          "isPrimary": true,
+          "parseStatus": "PARSED",
+          "extractedText": "Ananya Gupta | CSE | CGPA 9.04 | Python, Machine Learning, SQL, PostgreSQL, Java",
+          "extractedSkillIds": [
+            6,
+            21,
+            7,
+            8,
+            1
+          ],
+          "extractedSkillNames": [
+            "Python",
+            "Machine Learning",
+            "SQL",
+            "PostgreSQL",
+            "Java"
+          ],
+          "detectedCgpa": 9.04,
+          "uploadedAt": "2026-11-08T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "userId": 9,
+      "fullName": "Vikram Joshi",
+      "email": "vikram.joshi@campus.edu",
+      "rollNumber": "2023ECE034",
+      "departmentId": 3,
+      "departmentCode": "ECE",
+      "departmentName": "Electronics & Communication",
+      "batchYear": 2027,
+      "phone": "+91 97654 11223",
+      "dob": "2004-11-30",
+      "currentCgpa": 8.21,
+      "activeBacklogs": 0,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "https://github.com/vikramjoshi",
+      "linkedinUrl": "https://linkedin.com/in/vikramjoshi",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 5,
+          "skillId": 16,
+          "skillName": "C++",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 5,
+          "skillId": 22,
+          "skillName": "Embedded C",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 5,
+          "skillId": 23,
+          "skillName": "Verilog",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 5,
+          "skillId": 25,
+          "skillName": "Linux",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [
+        {
+          "id": 5,
+          "studentId": 5,
+          "title": "CAN Bus Telemetry Logger",
+          "description": "RTOS firmware in Embedded C & C++ logging industrial sensor packets.",
+          "techStack": [
+            "Embedded C",
+            "C++",
+            "Linux"
+          ],
+          "url": ""
+        }
+      ],
+      "certifications": [],
+      "resumes": [
+        {
+          "id": 5,
+          "studentId": 5,
+          "fileName": "Vikram_Joshi_Embedded.txt",
+          "fileSize": 1100,
+          "mimeType": "text/plain",
+          "version": 1,
+          "isPrimary": true,
+          "parseStatus": "PARSED",
+          "extractedText": "Vikram Joshi | ECE | CGPA 8.21 | Embedded C, C++, Verilog, Linux",
+          "extractedSkillIds": [
+            22,
+            16,
+            23,
+            25
+          ],
+          "extractedSkillNames": [
+            "Embedded C",
+            "C++",
+            "Verilog",
+            "Linux"
+          ],
+          "detectedCgpa": 8.21,
+          "uploadedAt": "2026-11-09T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "userId": 10,
+      "fullName": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@campus.edu",
+      "rollNumber": "2023IT045",
+      "departmentId": 2,
+      "departmentCode": "IT",
+      "departmentName": "Information Technology",
+      "batchYear": 2027,
+      "phone": "+91 98450 55443",
+      "dob": "2005-03-17",
+      "currentCgpa": 8.45,
+      "activeBacklogs": 0,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "https://github.com/snehakulkarni",
+      "linkedinUrl": "https://linkedin.com/in/snehakulkarni",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 6,
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 6,
+          "skillId": 2,
+          "skillName": "Spring Boot",
+          "category": "FRAMEWORK",
+          "proficiency": 3,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 6,
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 6,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 6,
+          "skillId": 14,
+          "skillName": "REST APIs",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 6,
+          "skillId": 15,
+          "skillName": "Git",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 7,
+      "userId": 11,
+      "fullName": "Aditya Reddy",
+      "email": "aditya.reddy@campus.edu",
+      "rollNumber": "2023CSE071",
+      "departmentId": 1,
+      "departmentCode": "CSE",
+      "departmentName": "Computer Science & Engineering",
+      "batchYear": 2027,
+      "phone": "+91 99001 77665",
+      "dob": "2005-08-05",
+      "currentCgpa": 6.85,
+      "activeBacklogs": 1,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 7,
+          "skillId": 17,
+          "skillName": "JavaScript",
+          "category": "LANGUAGE",
+          "proficiency": 3,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 7,
+          "skillId": 4,
+          "skillName": "React",
+          "category": "FRAMEWORK",
+          "proficiency": 3,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 7,
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "proficiency": 3,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 8,
+      "userId": 12,
+      "fullName": "Neha Patel",
+      "email": "neha.patel@campus.edu",
+      "rollNumber": "2023ME022",
+      "departmentId": 4,
+      "departmentCode": "ME",
+      "departmentName": "Mechanical Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98250 33112",
+      "dob": "2005-05-22",
+      "currentCgpa": 8.55,
+      "activeBacklogs": 0,
+      "placementStatus": "PLACED",
+      "githubUrl": "",
+      "linkedinUrl": "https://linkedin.com/in/nehapatel-me",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 8,
+          "skillId": 24,
+          "skillName": "CAD / SolidWorks",
+          "category": "TOOL",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 8,
+          "skillId": 6,
+          "skillName": "Python",
+          "category": "LANGUAGE",
+          "proficiency": 3,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 9,
+      "userId": 13,
+      "fullName": "Karthik Subramanian",
+      "email": "karthik.subramanian@campus.edu",
+      "rollNumber": "2023CSE053",
+      "departmentId": 1,
+      "departmentCode": "CSE",
+      "departmentName": "Computer Science & Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98401 44556",
+      "dob": "2005-09-14",
+      "currentCgpa": 8.89,
+      "activeBacklogs": 0,
+      "placementStatus": "PLACED",
+      "githubUrl": "https://github.com/karthiksub",
+      "linkedinUrl": "",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 9,
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 2,
+          "skillName": "Spring Boot",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 8,
+          "skillName": "PostgreSQL",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 9,
+          "skillName": "Docker",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 10,
+          "skillName": "Kubernetes",
+          "category": "TOOL",
+          "proficiency": 3,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 9,
+          "skillId": 13,
+          "skillName": "System Design",
+          "category": "CONCEPT",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 10,
+      "userId": 14,
+      "fullName": "Divya Menon",
+      "email": "divya.menon@campus.edu",
+      "rollNumber": "2023ECE018",
+      "departmentId": 3,
+      "departmentCode": "ECE",
+      "departmentName": "Electronics & Communication",
+      "batchYear": 2027,
+      "phone": "+91 97450 99881",
+      "dob": "2005-07-02",
+      "currentCgpa": 8.75,
+      "activeBacklogs": 0,
+      "placementStatus": "PLACED",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 10,
+          "skillId": 22,
+          "skillName": "Embedded C",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 10,
+          "skillId": 23,
+          "skillName": "Verilog",
+          "category": "LANGUAGE",
+          "proficiency": 5,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 10,
+          "skillId": 16,
+          "skillName": "C++",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 11,
+      "userId": 15,
+      "fullName": "Harsh Agarwal",
+      "email": "harsh.agarwal@campus.edu",
+      "rollNumber": "2023IT062",
+      "departmentId": 2,
+      "departmentCode": "IT",
+      "departmentName": "Information Technology",
+      "batchYear": 2027,
+      "phone": "+91 98290 66778",
+      "dob": "2005-10-11",
+      "currentCgpa": 7.42,
+      "activeBacklogs": 0,
+      "placementStatus": "UNPLACED",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 11,
+          "skillId": 5,
+          "skillName": "Node.js",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 11,
+          "skillId": 4,
+          "skillName": "React",
+          "category": "FRAMEWORK",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 11,
+          "skillId": 17,
+          "skillName": "JavaScript",
+          "category": "LANGUAGE",
+          "proficiency": 4,
+          "source": "MANUAL"
+        },
+        {
+          "studentId": 11,
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "proficiency": 3,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    },
+    {
+      "id": 12,
+      "userId": 16,
+      "fullName": "Tanvi Desai",
+      "email": "tanvi.desai@campus.edu",
+      "rollNumber": "2023ME040",
+      "departmentId": 4,
+      "departmentCode": "ME",
+      "departmentName": "Mechanical Engineering",
+      "batchYear": 2027,
+      "phone": "+91 98222 11990",
+      "dob": "2005-01-08",
+      "currentCgpa": 7.8,
+      "activeBacklogs": 0,
+      "placementStatus": "OPTED_OUT",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "academics": [],
+      "skills": [
+        {
+          "studentId": 12,
+          "skillId": 24,
+          "skillName": "CAD / SolidWorks",
+          "category": "TOOL",
+          "proficiency": 4,
+          "source": "MANUAL"
+        }
+      ],
+      "projects": [],
+      "certifications": [],
+      "resumes": []
+    }
+  ],
+  "recruiterProfiles": [
+    {
+      "id": 1,
+      "userId": 3,
+      "companyId": 1,
+      "designation": "Lead Technical Recruiter"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "companyId": 2,
+      "designation": "University Recruiting Partner"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Java",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Java 17 Streams, Collections, Concurrency & JVM Memory"
+    },
+    {
+      "id": 2,
+      "name": "Spring Boot",
+      "category": "FRAMEWORK",
+      "isActive": true,
+      "learningTopic": "REST Controllers, Spring Data JPA, Security & Microservices"
+    },
+    {
+      "id": 3,
+      "name": "TypeScript",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Strict Generics, Utility Types & Type-Safe API Contracts"
+    },
+    {
+      "id": 4,
+      "name": "React",
+      "category": "FRAMEWORK",
+      "isActive": true,
+      "learningTopic": "Hooks, State Management, Server State & Performance Profiling"
+    },
+    {
+      "id": 5,
+      "name": "Node.js",
+      "category": "FRAMEWORK",
+      "isActive": true,
+      "learningTopic": "Event Loop, Express Middleware, Streams & Async Error Handling"
+    },
+    {
+      "id": 6,
+      "name": "Python",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Pythonic Data Structures, AsyncIO, FastAPI & Scripting"
+    },
+    {
+      "id": 7,
+      "name": "SQL",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Joins, Window Functions, CTEs & Query Indexing"
+    },
+    {
+      "id": 8,
+      "name": "PostgreSQL",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "B-Tree Indexes, EXPLAIN ANALYZE, Transactions & Locking"
+    },
+    {
+      "id": 9,
+      "name": "Docker",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "Multi-Stage Dockerfiles, Compose Networks & Image Hardening"
+    },
+    {
+      "id": 10,
+      "name": "Kubernetes",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "Pods, Deployments, Services & ConfigMaps"
+    },
+    {
+      "id": 11,
+      "name": "AWS",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "EC2, S3, RDS, IAM Least Privilege & CloudWatch"
+    },
+    {
+      "id": 12,
+      "name": "Data Structures & Algorithms",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Trees, Graphs, Dynamic Programming & Sliding Window Patterns"
+    },
+    {
+      "id": 13,
+      "name": "System Design",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Load Balancing, Caching, Sharding & Rate Limiting"
+    },
+    {
+      "id": 14,
+      "name": "REST APIs",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Resource Modeling, Idempotency, Status Codes & Pagination"
+    },
+    {
+      "id": 15,
+      "name": "Git",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "Branching Workflows, Rebasing & Pull Request Reviews"
+    },
+    {
+      "id": 16,
+      "name": "C++",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "STL Containers, Smart Pointers & Memory Management"
+    },
+    {
+      "id": 17,
+      "name": "JavaScript",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Closures, Promises, Event Loop & ES2023 Features"
+    },
+    {
+      "id": 18,
+      "name": "Next.js",
+      "category": "FRAMEWORK",
+      "isActive": true,
+      "learningTopic": "App Router, Server Components & Edge Caching"
+    },
+    {
+      "id": 19,
+      "name": "Redis",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "In-Memory Caching, TTL Strategies & Pub/Sub"
+    },
+    {
+      "id": 20,
+      "name": "Microservices",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Service Boundaries, Circuit Breakers & Eventual Consistency"
+    },
+    {
+      "id": 21,
+      "name": "Machine Learning",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Supervised Models, Feature Engineering & Cross-Validation"
+    },
+    {
+      "id": 22,
+      "name": "Embedded C",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "Interrupts, RTOS Scheduling & Register-Level I/O"
+    },
+    {
+      "id": 23,
+      "name": "Verilog",
+      "category": "LANGUAGE",
+      "isActive": true,
+      "learningTopic": "RTL Synthesis, Timing Closure & Testbenches"
+    },
+    {
+      "id": 24,
+      "name": "CAD / SolidWorks",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "Parametric Assemblies, GD&T & FEA Stress Simulation"
+    },
+    {
+      "id": 25,
+      "name": "Linux",
+      "category": "TOOL",
+      "isActive": true,
+      "learningTopic": "Shell Scripting, Process Signals, Permissions & Networking"
+    },
+    {
+      "id": 26,
+      "name": "GraphQL",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "Schema Design, Resolvers & N+1 DataLoader Optimization"
+    },
+    {
+      "id": 27,
+      "name": "CI/CD",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "GitHub Actions Pipelines, Automated Testing & Artifact Releases"
+    },
+    {
+      "id": 28,
+      "name": "Object-Oriented Programming",
+      "category": "CONCEPT",
+      "isActive": true,
+      "learningTopic": "SOLID Principles, Design Patterns & Dependency Injection"
+    }
+  ],
+  "skillAliases": [
+    {
+      "id": 1,
+      "skillId": 17,
+      "alias": "JS"
+    },
+    {
+      "id": 2,
+      "skillId": 3,
+      "alias": "TS"
+    },
+    {
+      "id": 3,
+      "skillId": 4,
+      "alias": "ReactJS"
+    },
+    {
+      "id": 4,
+      "skillId": 4,
+      "alias": "React.js"
+    },
+    {
+      "id": 5,
+      "skillId": 5,
+      "alias": "Node"
+    },
+    {
+      "id": 6,
+      "skillId": 5,
+      "alias": "Express"
+    },
+    {
+      "id": 7,
+      "skillId": 8,
+      "alias": "Postgres"
+    },
+    {
+      "id": 8,
+      "skillId": 10,
+      "alias": "K8s"
+    },
+    {
+      "id": 9,
+      "skillId": 12,
+      "alias": "DSA"
+    },
+    {
+      "id": 10,
+      "skillId": 12,
+      "alias": "Algorithms"
+    },
+    {
+      "id": 11,
+      "skillId": 2,
+      "alias": "Spring"
+    },
+    {
+      "id": 12,
+      "skillId": 6,
+      "alias": "Py"
+    },
+    {
+      "id": 13,
+      "skillId": 21,
+      "alias": "ML"
+    },
+    {
+      "id": 14,
+      "skillId": 28,
+      "alias": "OOP"
+    },
+    {
+      "id": 15,
+      "skillId": 28,
+      "alias": "OOPs"
+    },
+    {
+      "id": 16,
+      "skillId": 18,
+      "alias": "NextJS"
+    },
+    {
+      "id": 17,
+      "skillId": 7,
+      "alias": "MySQL"
+    },
+    {
+      "id": 18,
+      "skillId": 11,
+      "alias": "Amazon Web Services"
+    },
+    {
+      "id": 19,
+      "skillId": 14,
+      "alias": "REST"
+    },
+    {
+      "id": 20,
+      "skillId": 27,
+      "alias": "GitHub Actions"
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "Razorpay Technologies",
+      "website": "https://razorpay.com",
+      "industry": "FinTech & Payments",
+      "description": "Full-stack payments infrastructure and banking platform powering millions of Indian businesses.",
+      "location": "Bengaluru",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Atlassian Cloud",
+      "website": "https://atlassian.com",
+      "industry": "Enterprise Collaboration",
+      "description": "Cloud engineering teams building Jira, Confluence, and high-scale developer collaboration tools.",
+      "location": "Bengaluru / Hyderabad",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Flipkart Commerce",
+      "website": "https://flipkart.com",
+      "industry": "E-Commerce & Supply Chain",
+      "description": "High-throughput distributed systems, search ranking, and fulfillment automation at national scale.",
+      "location": "Bengaluru",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Siemens Digital Industries",
+      "website": "https://siemens.com",
+      "industry": "Industrial Software & Automation",
+      "description": "Embedded systems, industrial IoT, and digital twin simulation software for manufacturing.",
+      "location": "Pune / Noida",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Zoho Systems",
+      "website": "https://zoho.com",
+      "industry": "SaaS Productivity",
+      "description": "Integrated suite of cloud applications built on custom Java and high-efficiency infrastructure.",
+      "location": "Chennai",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Micron Semiconductor",
+      "website": "https://micron.com",
+      "industry": "Semiconductors & Hardware",
+      "description": "Memory architecture verification, RTL design, and firmware validation engineering.",
+      "location": "Hyderabad",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-28T09:30:00.000Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "companyId": 1,
+      "companyName": "Razorpay Technologies",
+      "companyIndustry": "FinTech & Payments",
+      "title": "Software Development Engineer — Payments Core",
+      "description": "Design and scale resilient payment settlement APIs, idempotent ledger services, and real-time fraud pipelines serving 10M+ daily transactions.",
+      "jobType": "FULL_TIME",
+      "location": "Bengaluru",
+      "ctcMin": 18,
+      "ctcMax": 24,
+      "driveDate": "2026-12-12",
+      "applicationDeadline": "2026-12-08",
+      "status": "OPEN",
+      "createdByUserId": 3,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 2,
+          "skillName": "Spring Boot",
+          "category": "FRAMEWORK",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 8,
+          "skillName": "PostgreSQL",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 14,
+          "skillName": "REST APIs",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 9,
+          "skillName": "Docker",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        },
+        {
+          "skillId": 19,
+          "skillName": "Redis",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        },
+        {
+          "skillId": 13,
+          "skillName": "System Design",
+          "category": "CONCEPT",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 7.5,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          1,
+          2
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 1,
+          "jobId": 1,
+          "roundNumber": 1,
+          "name": "Online Coding Assessment",
+          "type": "APTITUDE",
+          "scheduledAt": "2026-12-12T10:00:00Z"
+        },
+        {
+          "id": 2,
+          "jobId": 1,
+          "roundNumber": 2,
+          "name": "Backend Architecture & DSA",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-14T11:00:00Z"
+        },
+        {
+          "id": 3,
+          "jobId": 1,
+          "roundNumber": 3,
+          "name": "Hiring Manager & Culture Fit",
+          "type": "HR",
+          "scheduledAt": "2026-12-15T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "companyId": 2,
+      "companyName": "Atlassian Cloud",
+      "companyIndustry": "Enterprise Collaboration",
+      "title": "Full-Stack Platform Engineer",
+      "description": "Build modular web experiences in React & TypeScript backed by high-availability cloud APIs and distributed microservices.",
+      "jobType": "FULL_TIME",
+      "location": "Bengaluru / Hybrid",
+      "ctcMin": 24,
+      "ctcMax": 32,
+      "driveDate": "2026-12-18",
+      "applicationDeadline": "2026-12-14",
+      "status": "OPEN",
+      "createdByUserId": 4,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 3,
+          "skillName": "TypeScript",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 4,
+          "skillName": "React",
+          "category": "FRAMEWORK",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 14,
+          "skillName": "REST APIs",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 5,
+          "skillName": "Node.js",
+          "category": "FRAMEWORK",
+          "importance": "PREFERRED"
+        },
+        {
+          "skillId": 11,
+          "skillName": "AWS",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        },
+        {
+          "skillId": 27,
+          "skillName": "CI/CD",
+          "category": "CONCEPT",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 8,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          1,
+          2,
+          3
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 4,
+          "jobId": 2,
+          "roundNumber": 1,
+          "name": "Browser & DSA Coding",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-18T10:00:00Z"
+        },
+        {
+          "id": 5,
+          "jobId": 2,
+          "roundNumber": 2,
+          "name": "System & UI Craft Interview",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-19T14:00:00Z"
+        },
+        {
+          "id": 6,
+          "jobId": 2,
+          "roundNumber": 3,
+          "name": "Values & Leadership Round",
+          "type": "HR",
+          "scheduledAt": "2026-12-20T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "companyId": 3,
+      "companyName": "Flipkart Commerce",
+      "companyIndustry": "E-Commerce & Supply Chain",
+      "title": "SDE-1 (Distributed Backend)",
+      "description": "Work on catalog indexing, order fulfillment state machines, and high-concurrency checkout microservices during flagship sale events.",
+      "jobType": "FULL_TIME",
+      "location": "Bengaluru",
+      "ctcMin": 16,
+      "ctcMax": 21,
+      "driveDate": "2026-12-21",
+      "applicationDeadline": "2026-12-17",
+      "status": "OPEN",
+      "createdByUserId": 2,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 28,
+          "skillName": "Object-Oriented Programming",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 20,
+          "skillName": "Microservices",
+          "category": "CONCEPT",
+          "importance": "PREFERRED"
+        },
+        {
+          "skillId": 19,
+          "skillName": "Redis",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 7,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          1,
+          2
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 7,
+          "jobId": 3,
+          "roundNumber": 1,
+          "name": "Machine Coding Round",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-21T09:30:00Z"
+        },
+        {
+          "id": 8,
+          "jobId": 3,
+          "roundNumber": 2,
+          "name": "Problem Solving & CS Fundamentals",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-22T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "companyId": 4,
+      "companyName": "Siemens Digital Industries",
+      "companyIndustry": "Industrial Software & Automation",
+      "title": "Embedded & Industrial IoT Engineer",
+      "description": "Develop deterministic RTOS firmware, industrial telemetry gateways, and C++/Linux simulation drivers for smart factories.",
+      "jobType": "FULL_TIME",
+      "location": "Pune",
+      "ctcMin": 11,
+      "ctcMax": 14,
+      "driveDate": "2026-12-23",
+      "applicationDeadline": "2026-12-19",
+      "status": "OPEN",
+      "createdByUserId": 2,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 16,
+          "skillName": "C++",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 22,
+          "skillName": "Embedded C",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 25,
+          "skillName": "Linux",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 15,
+          "skillName": "Git",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 7.2,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          1,
+          3,
+          4
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 9,
+          "jobId": 4,
+          "roundNumber": 1,
+          "name": "Core Aptitude & C/C++ Test",
+          "type": "APTITUDE",
+          "scheduledAt": "2026-12-23T10:00:00Z"
+        },
+        {
+          "id": 10,
+          "jobId": 4,
+          "roundNumber": 2,
+          "name": "Technical Panel",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-24T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "companyId": 5,
+      "companyName": "Zoho Systems",
+      "companyIndustry": "SaaS Productivity",
+      "title": "Member Technical Staff — Product Engineering",
+      "description": "Join core SaaS product teams building fast, low-memory web applications and custom SQL storage engines.",
+      "jobType": "FULL_TIME",
+      "location": "Chennai",
+      "ctcMin": 9.5,
+      "ctcMax": 12,
+      "driveDate": "2026-12-26",
+      "applicationDeadline": "2026-12-22",
+      "status": "OPEN",
+      "createdByUserId": 2,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 1,
+          "skillName": "Java",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 7,
+          "skillName": "SQL",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 17,
+          "skillName": "JavaScript",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 12,
+          "skillName": "Data Structures & Algorithms",
+          "category": "CONCEPT",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 15,
+          "skillName": "Git",
+          "category": "TOOL",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 6.5,
+        "maxActiveBacklogs": 1,
+        "allowedDepartmentIds": [
+          1,
+          2,
+          3
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 11,
+          "jobId": 5,
+          "roundNumber": 1,
+          "name": "C/Java Programming Basics",
+          "type": "APTITUDE",
+          "scheduledAt": "2026-12-26T09:00:00Z"
+        },
+        {
+          "id": 12,
+          "jobId": 5,
+          "roundNumber": 2,
+          "name": "Application Design Round",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-27T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "companyId": 1,
+      "companyName": "Razorpay Technologies",
+      "companyIndustry": "FinTech & Payments",
+      "title": "Cloud Infrastructure & DevOps Intern",
+      "description": "6-month engineering internship automating Kubernetes deployment pipelines, observability dashboards, and container security checks.",
+      "jobType": "INTERN",
+      "location": "Bengaluru",
+      "ctcMin": 6,
+      "ctcMax": 7.2,
+      "driveDate": "2026-12-28",
+      "applicationDeadline": "2026-12-24",
+      "status": "PENDING_APPROVAL",
+      "createdByUserId": 3,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 9,
+          "skillName": "Docker",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 10,
+          "skillName": "Kubernetes",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 11,
+          "skillName": "AWS",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 25,
+          "skillName": "Linux",
+          "category": "TOOL",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 27,
+          "skillName": "CI/CD",
+          "category": "CONCEPT",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 7.5,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          1,
+          2
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 13,
+          "jobId": 6,
+          "roundNumber": 1,
+          "name": "Linux & Cloud Screening",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-28T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "companyId": 6,
+      "companyName": "Micron Semiconductor",
+      "companyIndustry": "Semiconductors & Hardware",
+      "title": "RTL Verification & Firmware Engineer",
+      "description": "Verify next-generation LPDDR memory controllers using SystemVerilog testbenches and C++ hardware models.",
+      "jobType": "FULL_TIME",
+      "location": "Hyderabad",
+      "ctcMin": 14,
+      "ctcMax": 17,
+      "driveDate": "2026-12-29",
+      "applicationDeadline": "2026-12-25",
+      "status": "OPEN",
+      "createdByUserId": 2,
+      "createdAt": "2026-11-28T09:30:00.000Z",
+      "skills": [
+        {
+          "skillId": 23,
+          "skillName": "Verilog",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 16,
+          "skillName": "C++",
+          "category": "LANGUAGE",
+          "importance": "REQUIRED"
+        },
+        {
+          "skillId": 22,
+          "skillName": "Embedded C",
+          "category": "LANGUAGE",
+          "importance": "PREFERRED"
+        }
+      ],
+      "eligibility": {
+        "minCgpa": 7.5,
+        "maxActiveBacklogs": 0,
+        "allowedDepartmentIds": [
+          3
+        ],
+        "batchYear": 2027
+      },
+      "rounds": [
+        {
+          "id": 14,
+          "jobId": 7,
+          "roundNumber": 1,
+          "name": "Digital Logic & Verilog Test",
+          "type": "TECHNICAL",
+          "scheduledAt": "2026-12-29T10:00:00Z"
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "studentName": "Arjun Mehta",
+      "studentRollNumber": "2023CSE042",
+      "studentEmail": "arjun.mehta@campus.edu",
+      "studentCgpa": 8.64,
+      "studentBacklogs": 0,
+      "departmentCode": "CSE",
+      "jobId": 1,
+      "jobTitle": "Software Development Engineer — Payments Core",
+      "companyId": 1,
+      "companyName": "Razorpay Technologies",
+      "resumeId": 1,
+      "resumeFileName": "Arjun_Mehta_SDE_Resume_v2.txt",
+      "status": "ROUND_1",
+      "matchPercentage": 76,
+      "appliedAt": "2026-11-18T10:15:00.000Z",
+      "history": [
+        {
+          "id": 1,
+          "applicationId": 1,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 1,
+          "changedByName": "Arjun Mehta",
+          "remarks": "Submitted application with primary resume v1",
+          "changedAt": "2026-11-18T10:15:00.000Z"
+        },
+        {
+          "id": 2,
+          "applicationId": 1,
+          "fromStatus": "APPLIED",
+          "toStatus": "SHORTLISTED",
+          "changedByUserId": 3,
+          "changedByName": "Siddharth Rao",
+          "remarks": "Strong Java & Spring Boot gateway project",
+          "changedAt": "2026-11-20T14:40:00.000Z"
+        },
+        {
+          "id": 3,
+          "applicationId": 1,
+          "fromStatus": "SHORTLISTED",
+          "toStatus": "ROUND_1",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Scheduled for Online Coding Assessment",
+          "changedAt": "2026-11-22T09:10:00.000Z"
+        }
+      ],
+      "roundResults": [
+        {
+          "id": 1,
+          "applicationId": 1,
+          "roundId": 1,
+          "roundName": "Online Coding Assessment",
+          "roundNumber": 1,
+          "result": "PASS",
+          "feedback": "Solved 2/2 DSA problems with optimal O(N log N) complexity.",
+          "evaluatedAt": "2026-11-25T17:00:00.000Z"
+        }
+      ],
+      "offer": null
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "studentName": "Priya Sharma",
+      "studentRollNumber": "2023IT011",
+      "studentEmail": "priya.sharma@campus.edu",
+      "studentCgpa": 9.18,
+      "studentBacklogs": 0,
+      "departmentCode": "IT",
+      "jobId": 2,
+      "jobTitle": "Full-Stack Platform Engineer",
+      "companyId": 2,
+      "companyName": "Atlassian Cloud",
+      "resumeId": 2,
+      "resumeFileName": "Priya_Sharma_Resume.txt",
+      "status": "SELECTED",
+      "matchPercentage": 84,
+      "appliedAt": "2026-11-12T09:00:00.000Z",
+      "history": [
+        {
+          "id": 4,
+          "applicationId": 2,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 6,
+          "changedByName": "Priya Sharma",
+          "remarks": "Applied to drive",
+          "changedAt": "2026-11-12T09:00:00.000Z"
+        },
+        {
+          "id": 5,
+          "applicationId": 2,
+          "fromStatus": "APPLIED",
+          "toStatus": "SHORTLISTED",
+          "changedByUserId": 4,
+          "changedByName": "Meera Iyer",
+          "remarks": "Top 5% academic and project profile",
+          "changedAt": "2026-11-14T11:20:00.000Z"
+        },
+        {
+          "id": 6,
+          "applicationId": 2,
+          "fromStatus": "SHORTLISTED",
+          "toStatus": "SELECTED",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Final offer extended by Atlassian Cloud",
+          "changedAt": "2026-11-24T16:00:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": {
+        "id": 1,
+        "applicationId": 2,
+        "studentId": 2,
+        "jobId": 2,
+        "companyName": "Atlassian Cloud",
+        "jobTitle": "Full-Stack Platform Engineer",
+        "ctc": 28,
+        "joiningDate": "2027-07-05",
+        "status": "ACCEPTED",
+        "createdAt": "2026-11-24T16:00:00.000Z"
+      }
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "studentName": "Rohan Verma",
+      "studentRollNumber": "2023CSE088",
+      "studentEmail": "rohan.verma@campus.edu",
+      "studentCgpa": 7.92,
+      "studentBacklogs": 0,
+      "departmentCode": "CSE",
+      "jobId": 2,
+      "jobTitle": "Full-Stack Platform Engineer",
+      "companyId": 2,
+      "companyName": "Atlassian Cloud",
+      "resumeId": 3,
+      "resumeFileName": "Rohan_Verma_Frontend.txt",
+      "status": "SHORTLISTED",
+      "matchPercentage": 79,
+      "appliedAt": "2026-11-19T12:10:00.000Z",
+      "history": [
+        {
+          "id": 7,
+          "applicationId": 3,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 7,
+          "changedByName": "Rohan Verma",
+          "remarks": "Applied with frontend portfolio",
+          "changedAt": "2026-11-19T12:10:00.000Z"
+        },
+        {
+          "id": 8,
+          "applicationId": 3,
+          "fromStatus": "APPLIED",
+          "toStatus": "SHORTLISTED",
+          "changedByUserId": 4,
+          "changedByName": "Meera Iyer",
+          "remarks": "Shortlisted for browser coding test",
+          "changedAt": "2026-11-23T15:00:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": null
+    },
+    {
+      "id": 4,
+      "studentId": 9,
+      "studentName": "Karthik Subramanian",
+      "studentRollNumber": "2023CSE053",
+      "studentEmail": "karthik.subramanian@campus.edu",
+      "studentCgpa": 8.89,
+      "studentBacklogs": 0,
+      "departmentCode": "CSE",
+      "jobId": 1,
+      "jobTitle": "Software Development Engineer — Payments Core",
+      "companyId": 1,
+      "companyName": "Razorpay Technologies",
+      "resumeId": 0,
+      "resumeFileName": "Profile_Snapshot.txt",
+      "status": "SELECTED",
+      "matchPercentage": 91,
+      "appliedAt": "2026-11-14T10:00:00.000Z",
+      "history": [
+        {
+          "id": 9,
+          "applicationId": 4,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 13,
+          "changedByName": "Karthik Subramanian",
+          "remarks": "Submitted application",
+          "changedAt": "2026-11-14T10:00:00.000Z"
+        },
+        {
+          "id": 10,
+          "applicationId": 4,
+          "fromStatus": "APPLIED",
+          "toStatus": "SELECTED",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Offer issued and accepted",
+          "changedAt": "2026-11-25T12:30:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": {
+        "id": 2,
+        "applicationId": 4,
+        "studentId": 9,
+        "jobId": 1,
+        "companyName": "Razorpay Technologies",
+        "jobTitle": "Software Development Engineer — Payments Core",
+        "ctc": 21,
+        "joiningDate": "2027-06-21",
+        "status": "ACCEPTED",
+        "createdAt": "2026-11-25T12:30:00.000Z"
+      }
+    },
+    {
+      "id": 5,
+      "studentId": 4,
+      "studentName": "Ananya Gupta",
+      "studentRollNumber": "2023CSE019",
+      "studentEmail": "ananya.gupta@campus.edu",
+      "studentCgpa": 9.04,
+      "studentBacklogs": 0,
+      "departmentCode": "CSE",
+      "jobId": 3,
+      "jobTitle": "SDE-1 (Distributed Backend)",
+      "companyId": 3,
+      "companyName": "Flipkart Commerce",
+      "resumeId": 4,
+      "resumeFileName": "Ananya_Gupta_CV.txt",
+      "status": "SELECTED",
+      "matchPercentage": 88,
+      "appliedAt": "2026-11-13T11:30:00.000Z",
+      "history": [
+        {
+          "id": 11,
+          "applicationId": 5,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 8,
+          "changedByName": "Ananya Gupta",
+          "remarks": "Applied to Flipkart drive",
+          "changedAt": "2026-11-13T11:30:00.000Z"
+        },
+        {
+          "id": 12,
+          "applicationId": 5,
+          "fromStatus": "APPLIED",
+          "toStatus": "SELECTED",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Selected in Flipkart Campus Drive",
+          "changedAt": "2026-11-26T14:15:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": {
+        "id": 3,
+        "applicationId": 5,
+        "studentId": 4,
+        "jobId": 3,
+        "companyName": "Flipkart Commerce",
+        "jobTitle": "SDE-1 (Distributed Backend)",
+        "ctc": 19,
+        "joiningDate": "2027-07-12",
+        "status": "ACCEPTED",
+        "createdAt": "2026-11-26T14:15:00.000Z"
+      }
+    },
+    {
+      "id": 6,
+      "studentId": 10,
+      "studentName": "Divya Menon",
+      "studentRollNumber": "2023ECE018",
+      "studentEmail": "divya.menon@campus.edu",
+      "studentCgpa": 8.75,
+      "studentBacklogs": 0,
+      "departmentCode": "ECE",
+      "jobId": 7,
+      "jobTitle": "RTL Verification & Firmware Engineer",
+      "companyId": 6,
+      "companyName": "Micron Semiconductor",
+      "resumeId": 0,
+      "resumeFileName": "Profile_Snapshot.txt",
+      "status": "SELECTED",
+      "matchPercentage": 93,
+      "appliedAt": "2026-11-15T10:00:00.000Z",
+      "history": [
+        {
+          "id": 13,
+          "applicationId": 6,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 14,
+          "changedByName": "Divya Menon",
+          "remarks": "Applied",
+          "changedAt": "2026-11-15T10:00:00.000Z"
+        },
+        {
+          "id": 14,
+          "applicationId": 6,
+          "fromStatus": "APPLIED",
+          "toStatus": "SELECTED",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Selected for RTL role",
+          "changedAt": "2026-11-27T11:00:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": {
+        "id": 4,
+        "applicationId": 6,
+        "studentId": 10,
+        "jobId": 7,
+        "companyName": "Micron Semiconductor",
+        "jobTitle": "RTL Verification & Firmware Engineer",
+        "ctc": 15.5,
+        "joiningDate": "2027-07-01",
+        "status": "ACCEPTED",
+        "createdAt": "2026-11-27T11:00:00.000Z"
+      }
+    },
+    {
+      "id": 7,
+      "studentId": 6,
+      "studentName": "Sneha Kulkarni",
+      "studentRollNumber": "2023IT045",
+      "studentEmail": "sneha.kulkarni@campus.edu",
+      "studentCgpa": 8.45,
+      "studentBacklogs": 0,
+      "departmentCode": "IT",
+      "jobId": 1,
+      "jobTitle": "Software Development Engineer — Payments Core",
+      "companyId": 1,
+      "companyName": "Razorpay Technologies",
+      "resumeId": 0,
+      "resumeFileName": "Profile_Snapshot.txt",
+      "status": "APPLIED",
+      "matchPercentage": 71,
+      "appliedAt": "2026-11-24T13:20:00.000Z",
+      "history": [
+        {
+          "id": 15,
+          "applicationId": 7,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 10,
+          "changedByName": "Sneha Kulkarni",
+          "remarks": "Submitted application",
+          "changedAt": "2026-11-24T13:20:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": null
+    },
+    {
+      "id": 8,
+      "studentId": 5,
+      "studentName": "Vikram Joshi",
+      "studentRollNumber": "2023ECE034",
+      "studentEmail": "vikram.joshi@campus.edu",
+      "studentCgpa": 8.21,
+      "studentBacklogs": 0,
+      "departmentCode": "ECE",
+      "jobId": 4,
+      "jobTitle": "Embedded & Industrial IoT Engineer",
+      "companyId": 4,
+      "companyName": "Siemens Digital Industries",
+      "resumeId": 5,
+      "resumeFileName": "Vikram_Joshi_Embedded.txt",
+      "status": "ROUND_2",
+      "matchPercentage": 90,
+      "appliedAt": "2026-11-20T09:45:00.000Z",
+      "history": [
+        {
+          "id": 16,
+          "applicationId": 8,
+          "fromStatus": null,
+          "toStatus": "APPLIED",
+          "changedByUserId": 9,
+          "changedByName": "Vikram Joshi",
+          "remarks": "Applied with RTOS project portfolio",
+          "changedAt": "2026-11-20T09:45:00.000Z"
+        },
+        {
+          "id": 17,
+          "applicationId": 8,
+          "fromStatus": "APPLIED",
+          "toStatus": "ROUND_2",
+          "changedByUserId": 2,
+          "changedByName": "Dr. Kavita Nair",
+          "remarks": "Cleared C/C++ screening test",
+          "changedAt": "2026-11-25T16:10:00.000Z"
+        }
+      ],
+      "roundResults": [],
+      "offer": null
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "applicationId": 2,
+      "studentId": 2,
+      "jobId": 2,
+      "companyName": "Atlassian Cloud",
+      "jobTitle": "Full-Stack Platform Engineer",
+      "ctc": 28,
+      "joiningDate": "2027-07-05",
+      "status": "ACCEPTED",
+      "createdAt": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "applicationId": 4,
+      "studentId": 9,
+      "jobId": 1,
+      "companyName": "Razorpay Technologies",
+      "jobTitle": "Software Development Engineer — Payments Core",
+      "ctc": 21,
+      "joiningDate": "2027-06-21",
+      "status": "ACCEPTED",
+      "createdAt": "2026-11-25T12:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "applicationId": 5,
+      "studentId": 4,
+      "jobId": 3,
+      "companyName": "Flipkart Commerce",
+      "jobTitle": "SDE-1 (Distributed Backend)",
+      "ctc": 19,
+      "joiningDate": "2027-07-12",
+      "status": "ACCEPTED",
+      "createdAt": "2026-11-26T14:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "applicationId": 6,
+      "studentId": 10,
+      "jobId": 7,
+      "companyName": "Micron Semiconductor",
+      "jobTitle": "RTL Verification & Firmware Engineer",
+      "ctc": 15.5,
+      "joiningDate": "2027-07-01",
+      "status": "ACCEPTED",
+      "createdAt": "2026-11-27T11:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "ROUND_RESULT",
+      "title": "Passed Round 1 — Razorpay Technologies",
+      "message": "You cleared Online Coding Assessment for SDE — Payments Core. Round 2 is scheduled for Dec 14.",
+      "isRead": false,
+      "createdAt": "2026-11-25T17:05:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "type": "DRIVE_ELIGIBLE",
+      "title": "Eligible for Atlassian Cloud Drive",
+      "message": "Your CSE profile (CGPA 8.64, 0 backlogs) matches eligibility rules for Full-Stack Platform Engineer (24–32 LPA).",
+      "isRead": false,
+      "createdAt": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "type": "APPROVAL",
+      "title": "Recruiter Drive Pending Approval",
+      "message": "Razorpay Technologies submitted \"Cloud Infrastructure & DevOps Intern\" for TPO review.",
+      "isRead": false,
+      "createdAt": "2026-11-27T11:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "type": "APPLICATION_UPDATE",
+      "title": "New Applicant for Payments Core",
+      "message": "Sneha Kulkarni (IT · CGPA 8.45) applied to Software Development Engineer — Payments Core.",
+      "isRead": false,
+      "createdAt": "2026-11-24T13:21:00.000Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1,
+      "userId": 2,
+      "userEmail": "tpo@campus.edu",
+      "userRole": "PLACEMENT_OFFICER",
+      "action": "DRIVE_PUBLISHED",
+      "entityType": "JOB",
+      "entityId": 1,
+      "details": "Published Razorpay Technologies SDE — Payments Core drive",
+      "timestamp": "2026-11-16T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "userEmail": "recruiter@razorpay.demo",
+      "userRole": "RECRUITER",
+      "action": "APPLICATION_STAGE_CHANGED",
+      "entityType": "APPLICATION",
+      "entityId": 1,
+      "details": "Moved Arjun Mehta from APPLIED to SHORTLISTED",
+      "timestamp": "2026-11-20T14:40:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "userEmail": "tpo@campus.edu",
+      "userRole": "PLACEMENT_OFFICER",
+      "action": "OFFER_RECORDED",
+      "entityType": "OFFER",
+      "entityId": 1,
+      "details": "Recorded 28 LPA Atlassian Cloud offer for Priya Sharma (2023IT011)",
+      "timestamp": "2026-11-24T16:00:00.000Z"
+    }
+  ]
+}
